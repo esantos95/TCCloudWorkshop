@@ -30,3 +30,5 @@ Esto generará ejecutables para Windows, Linux y macOS.
    ```bash
    npm run test:install
    ```
+## NOTAS
+1. Probando trigger
